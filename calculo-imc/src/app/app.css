@@ -1,0 +1,122 @@
+/* Reset básico */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Fundo com gradiente animado */
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(-45deg,#4facfe,#00f2fe,#43e97b,#38f9d7);
+  background-size:400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+/* animação do fundo */
+@keyframes gradientBG{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* Card principal */
+.container{
+  width:340px;
+  padding:35px;
+  border-radius:18px;
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.85);
+  box-shadow:0 15px 40px rgba(0,0,0,0.25);
+  text-align:center;
+  transition:0.4s;
+}
+
+/* efeito ao passar mouse */
+.container:hover{
+  transform: translateY(-8px) scale(1.02);
+}
+
+/* Título */
+h1{
+  margin-bottom:25px;
+  color:#333;
+  font-size:26px;
+  letter-spacing:1px;
+}
+
+/* Inputs modernos */
+input{
+  width:100%;
+  padding:14px;
+  margin:12px 0;
+  border-radius:10px;
+  border:1px solid #ddd;
+  font-size:16px;
+  transition:0.3s;
+}
+
+/* foco do input */
+input:focus{
+  border-color:#4facfe;
+  outline:none;
+  box-shadow:0 0 12px rgba(79,172,254,0.6);
+  transform:scale(1.03);
+}
+
+/* Botão moderno */
+button{
+  width:100%;
+  padding:14px;
+  margin-top:10px;
+  border:none;
+  border-radius:10px;
+  background: linear-gradient(135deg,#4facfe,#00c6ff);
+  color:white;
+  font-size:17px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+  letter-spacing:0.5px;
+}
+
+/* hover botão */
+button:hover{
+  transform:scale(1.05);
+  box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* clique botão */
+button:active{
+  transform:scale(0.96);
+}
+
+/* Resultado */
+p{
+  margin-top:18px;
+  font-size:18px;
+  color:#444;
+  animation: aparecer 0.6s ease;
+}
+
+/* destaque resultado */
+strong{
+  color:#00aaff;
+  font-size:20px;
+}
+
+/* animação de entrada */
+@keyframes aparecer{
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
